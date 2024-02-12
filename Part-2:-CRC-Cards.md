@@ -6,11 +6,14 @@ Classes Brainstorming
 * QRScanner
 * QRGenerator
 * EventManager
+* AdminProfileManager
+* AdminContentManager
 * AttendeeManager
 * NotificationManager
 * AdminManager
 * ImageManager
 * FirebaseManager(s)
+* LocationTracker
 
 
 Notes:
