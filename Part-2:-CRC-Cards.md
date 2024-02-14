@@ -8,10 +8,11 @@ Classes Brainstorming
 * EventManager
 * AdminProfileManager
 * AdminContentManager
-* AttendeeManager
+* AttendeesManager
 * NotificationManager
 * AdminManager
 * ImageManager
+* OrganizersManager
 * FirebaseManager(s)
 * LocationTracker
 
