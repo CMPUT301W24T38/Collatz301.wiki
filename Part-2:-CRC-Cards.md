@@ -122,3 +122,8 @@ Notes:
 | Create profile |  |
 | Update information such as name, homepage, and contact information on  profile |  |
 | Remove profile pictures |  |
+
+### AttendeeDBConnector
+| Responsibilities | Collaborators |
+| --- | --- |
+| Connects to the Firebase Firestore database | AttendeeDB |
