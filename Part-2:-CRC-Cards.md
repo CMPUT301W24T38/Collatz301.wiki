@@ -127,3 +127,48 @@ Notes:
 | Responsibilities | Collaborators |
 | --- | --- |
 | Connects to the Firebase Firestore database | AttendeeDB |
+
+## Administrator:
+
+### AdministratorActivity
+| Responsibilities | Collaborators |
+| --- | --- |
+| Browse events|  |
+| Browse profiles |  |
+| Browse images |  |
+
+### AdministratorEditActivity
+| Responsibilities | Collaborators |
+| --- | --- |
+| Remove events|  |
+| Remove profiles |  |
+| Remove images |  |
+
+### AdministratorDB
+| Responsibilities | Collaborators |
+| --- | --- |
+| Get all events |  |
+| Get all profiles |  |
+| Get all images |  |
+
+### AdministratorDBConnector
+| Responsibilities | Collaborators |
+| --- | --- |
+| Connects to the Firebase Firestore database | AdministratorDB |
+
+## Geolocation:
+
+### GeolocationEditActivity
+| Responsibilities | Collaborators |
+| --- | --- |
+| Enable or disable geolocation tracking for event verification|  |
+
+### GeolocationDB
+| Responsibilities | Collaborators |
+| --- | --- |
+| Get geolocation tracking for events |  |
+
+### GeolocationDBConnector
+| Responsibilities | Collaborators |
+| --- | --- |
+| Connects to the Firebase Firestore database | GeolocationDB |
