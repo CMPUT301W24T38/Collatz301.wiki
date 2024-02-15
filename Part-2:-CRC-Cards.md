@@ -30,6 +30,7 @@ Notes:
 | Keeps organizer |  |
 | Keeps event date |  |
 | Keeps event description |  |
+| Keeps event poster |  |
 
 ### Organizer
 | Responsibilities | Collaborators |
@@ -63,7 +64,7 @@ Notes:
 | Send notifications to all attendees through the app |  |
 | Receive alerts for important milestones |  |
 
-### OrganizerStorageContoller
+### OrganizerStorageController
 | Responsibilities | Collaborators |
 | --- | --- |
 | Store event details |  |
@@ -90,6 +91,7 @@ Notes:
 | Keep name |  |
 | Keep homepage |  |
 | Keep contact information |  |
+| Keep profile picture |  |
 
 ### AttendeeActivity
 | Responsibilities | Collaborators |
@@ -104,6 +106,11 @@ Notes:
 | Upload a profile picture |  |
 | Remove profile pictures |  |
 | Update information such as name, homepage, and contact information |  |
+
+### ProfilePictureGenerator
+| Responsibilities | Collaborators |
+| --- | --- |
+| Generate and set default profile picture based on profile name | User |
 
 ### AttendeeNotificationManager
 | Responsibilities | Collaborators |
@@ -133,23 +140,23 @@ Notes:
 ### AdministratorActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Browse events| EventDB |
-| Browse profiles |  |
-| Browse images |  |
+| Browse events| AdministratorDB |
+| Browse profiles | AdministratorDB |
+| Browse images | AdministratorDB |
 
 ### AdministratorEditActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Remove events| EventDB |
-| Remove profiles | ProfileEditActivity? |
-| Remove images | ProfileEditActivity? |
+| Remove events| AdministratorDB |
+| Remove profiles | AdministratorDB |
+| Remove images | AdministratorDB |
 
 ### AdministratorDB
 | Responsibilities | Collaborators |
 | --- | --- |
 | Get all events | EventDB |
-| Get all profiles | ProfileEditActivity? |
-| Get all images | ProfileEditActivity? |
+| Get all profiles | AttendeeDB |
+| Get all images | ImageDB |
 
 ### AdministratorDBConnector
 | Responsibilities | Collaborators |
@@ -172,3 +179,16 @@ Notes:
 | Responsibilities | Collaborators |
 | --- | --- |
 | Connects to the Firebase Firestore database | GeolocationDB |
+
+Images:
+### ImageDB
+| Responsibilities | Collaborators |
+| --- | --- |
+| Create lists for event posters and profile pictures |  |
+| Updates event poster list | EventDB |
+| Updates profile picture list | AttendeeDB |
+
+### ImageDBConnector
+| Responsibilities | Collaborators |
+| --- | --- |
+| Connects to the Firebase Firestore database | ImageDB |
