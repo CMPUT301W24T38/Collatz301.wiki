@@ -42,7 +42,7 @@ Notes:
 | Display a list of attendees who have checked in |  |
 | Display who is signed up to attend my event |  |
 | Display event poster |  |
-| Display where users are checking in from |  |
+| Display where users are checking in from | Geolocation |
 | Display how many times an attendee has checked into an event |  |
 
 ### OrganizerEventEditActivity
