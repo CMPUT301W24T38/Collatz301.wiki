@@ -31,6 +31,7 @@ Notes:
 | Keeps event date |  |
 | Keeps event description |  |
 | Keeps event poster |  |
+| Keeps limit on event signups |  |
 
 ### Organizer
 | Responsibilities | Collaborators |
@@ -40,17 +41,17 @@ Notes:
 ### OrganizerActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Display a list of attendees who have checked in |  |
-| Display who is signed up to attend my event |  |
-| Display event poster |  |
+| Display a list of attendees who have checked in | OrganizerStorageController |
+| Display who is signed up to attend my event | AttendeeDB |
+| Display event poster | Event |
 | Display where users are checking in from | Geolocation |
 | Display how many times an attendee has checked into an event |  |
 
 ### OrganizerEventEditActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Create a new event |  |
-| Limit the number of attendees that can sign up for an event |  |
+| Create a new event | OrganizerStorageController |
+| Limit the number of attendees that can sign up for an event | OrganizerStorageController |
 
 ### OrganizerQREditActivity
 | Responsibilities | Collaborators |
@@ -67,8 +68,8 @@ Notes:
 ### OrganizerStorageController
 | Responsibilities | Collaborators |
 | --- | --- |
-| Store event details |  |
-| Get most current attendee list |  |
+| Store event details | Event |
+| Get most current attendee list | EventDB |
 | Link event, unique promotion QR code, event description, and event poster |  |
 
 ### EventDB
@@ -93,12 +94,21 @@ Notes:
 | Keep contact information |  |
 | Keep profile picture |  |
 
+### AttendeeStatus
+| Responsibilities | Collaborators |
+| --- | --- |
+| Manage and track current check-in status |  |
+| Manage and track event signups |  |
+
 ### AttendeeActivity
 | Responsibilities | Collaborators |
 | --- | --- |
+| Check in to an event by scanning QR code | QRScanner |
 | View event details and announcements |  |
 | Browse event posters/event details of other events |  |
 | Display registered event current and present |  |
+| Sign up to attend an event from the event details |  |
+| See what events I have signed up for | AttendeeStorageController |
 
 ### ProfileEditActivity
 | Responsibilities | Collaborators |
@@ -117,11 +127,11 @@ Notes:
 | --- | --- |
 | Receive push notifications with important updates from the event organizers |  |
 
-### AttendeeStorageContoller
+### AttendeeStorageController
 | Responsibilities | Collaborators |
 | --- | --- |
 | Store profile details |  |
-| Get events signed up for |  |
+| Get events signed up for | AttendeeStatus |
 
 ### AttendeeDB
 | Responsibilities | Collaborators |
@@ -192,3 +202,10 @@ Images:
 | Responsibilities | Collaborators |
 | --- | --- |
 | Connects to the Firebase Firestore database | ImageDB |
+
+Check-in:
+### QRScanner
+| Responsibilities | Collaborators |
+| --- | --- |
+| Checks attendee in to event (increments check in count) | AttendeeStatus |
+| Sends new check in to EventDB | EventDB |
