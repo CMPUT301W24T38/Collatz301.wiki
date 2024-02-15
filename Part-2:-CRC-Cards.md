@@ -166,7 +166,7 @@ Notes:
 ### GeolocationDB
 | Responsibilities | Collaborators |
 | --- | --- |
-| Get geolocation tracking for events |  |
+| Get geolocation tracking for events | EventDB |
 
 ### GeolocationDBConnector
 | Responsibilities | Collaborators |
