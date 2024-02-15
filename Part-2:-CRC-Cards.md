@@ -133,23 +133,23 @@ Notes:
 ### AdministratorActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Browse events|  |
+| Browse events| EventDB |
 | Browse profiles |  |
 | Browse images |  |
 
 ### AdministratorEditActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Remove events|  |
-| Remove profiles |  |
-| Remove images |  |
+| Remove events| EventDB |
+| Remove profiles | ProfileEditActivity? |
+| Remove images | ProfileEditActivity? |
 
 ### AdministratorDB
 | Responsibilities | Collaborators |
 | --- | --- |
-| Get all events |  |
-| Get all profiles |  |
-| Get all images |  |
+| Get all events | EventDB |
+| Get all profiles | ProfileEditActivity? |
+| Get all images | ProfileEditActivity? |
 
 ### AdministratorDBConnector
 | Responsibilities | Collaborators |
