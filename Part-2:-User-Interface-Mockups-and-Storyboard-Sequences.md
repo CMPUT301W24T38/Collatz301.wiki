@@ -1,2 +1,2 @@
 User Interface Mockups and Storyboard Sequences
-![Storyboard_Page_2](https://github.com/CMPUT301W24T38/Collatz301/assets/108090182/518e4258-6c88-4cec-8859-b64b3bef2914)
+https://cdn.discordapp.com/attachments/646494877986586677/1208131605579833415/Untitled.png?ex=65e22b3c&is=65cfb63c&hm=94c1d3e3f74e7a9fd4a5e3f3be911878b8e18865b5d3ebb393870e03e7fe21b6&
