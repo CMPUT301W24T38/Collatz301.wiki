@@ -19,7 +19,7 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Display a list of attendees who have checked in | OrganizerStorageController |
-| Display who is signed up to attend my event | AttendeeDB |
+| Display who is signed up to attend my event | AttendeeStorageController |
 | Display event poster | Event |
 | Display where users are checking in from | Geolocation |
 | Display how many times an attendee has checked into an event |  |
@@ -28,7 +28,7 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Create a new event | OrganizerStorageController |
-| Limit the number of attendees that can sign up for an event | EVent |
+| Limit the number of attendees that can sign up for an event | Event |
 
 ### QRGenerator
 | Responsibilities | Collaborators |
@@ -52,7 +52,8 @@
 | --- | --- |
 | Store event details | Event |
 | Get most current attendee list | EventDB |
-| Link event, unique promotion QR code, event description, and event poster | QRGenerator |
+| Link event, unique promotion QR code, event description, and event poster | AttendeeStorageController |
+|  | QRGenerator |
 
 ### EventDB
 | Responsibilities | Collaborators |
