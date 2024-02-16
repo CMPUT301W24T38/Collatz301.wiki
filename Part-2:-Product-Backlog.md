@@ -1,3 +1,5 @@
+[Product Backlog Kanban Board Link](https://github.com/orgs/CMPUT301W24T38/projects/2)
+
 ## Organizer:
 
 | Issue | Description | Half-way Checkpoint Release? |
