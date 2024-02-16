@@ -8,3 +8,7 @@ Darrian:
 
 Nathan:
 * Worked on Storyboard
+
+Michael:
+* Worked on UI Mockups
+* Worked on UI Storyboard
