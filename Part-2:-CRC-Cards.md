@@ -28,7 +28,7 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Create a new event | OrganizerStorageController |
-| Limit the number of attendees that can sign up for an event | OrganizerStorageController |
+| Limit the number of attendees that can sign up for an event | EVent |
 
 ### QRGenerator
 | Responsibilities | Collaborators |
