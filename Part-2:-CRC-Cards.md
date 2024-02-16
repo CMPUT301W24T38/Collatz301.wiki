@@ -1,33 +1,10 @@
-Classes Brainstorming
-* organizers ---
-* attendees
-* administrator
-* event ---
-* QRScanner
-* QRGenerator ---
-* EventManager
-* AdminProfileManager
-* AdminContentManager
-* AttendeesManager
-* NotificationManager
-* AdminManager
-* ImageManager
-* OrganizersManager
-* FirebaseManager(s)
-* LocationTracker
-
-
-Notes:
-* various UI classes will be necessary as well but may be easier to plan once we have a more comprehensive list of classes and functionalities
-* Firebase activities can be implemented as their own class(es) or as a part of other classes or a combination of both
-
 ## Organizer:
 
 ### Event
 | Responsibilities | Collaborators |
 | --- | --- |
 | Keeps event title |  |
-| Keeps organizer |  |
+| Keeps organizer | Organizer |
 | Keeps event date |  |
 | Keeps event description |  |
 | Keeps event poster |  |
@@ -53,31 +30,36 @@ Notes:
 | Create a new event | OrganizerStorageController |
 | Limit the number of attendees that can sign up for an event | OrganizerStorageController |
 
+### QRGenerator
+| Responsibilities | Collaborators |
+| --- | --- |
+| Holds a unique QR code |  |
+
 ### OrganizerQREditActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Generate a unique QR code |  |
-| Give option to reuse QR code |  |
+| Generate a unique QR code for an event | Event |
+| Give option to reuse QR code | QRGenerator |
 
 ### OrganizerNotificationManager
 | Responsibilities | Collaborators |
 | --- | --- |
-| Send notifications to all attendees through the app |  |
-| Receive alerts for important milestones |  |
+| Send notifications to all attendees through the app | AttendeeStorageController |
+| Receive alerts for important milestones | AttendeeNotificationManager |
 
 ### OrganizerStorageController
 | Responsibilities | Collaborators |
 | --- | --- |
 | Store event details | Event |
 | Get most current attendee list | EventDB |
-| Link event, unique promotion QR code, event description, and event poster |  |
+| Link event, unique promotion QR code, event description, and event poster | QRGenerator |
 
 ### EventDB
 | Responsibilities | Collaborators |
 | --- | --- |
-| Create new events with unique promotion QR code, event description, and event poster |  |
-| Update attendee list |  |
-| Update events |  |
+| Create new events with unique promotion QR code, event description, and event poster | EventDBConnector |
+| Update attendee list | AttendeeStorageController |
+| Update events | OrganizerStorageController |
 
 ### EventDBConnector
 | Responsibilities | Collaborators |
@@ -98,24 +80,24 @@ Notes:
 | Responsibilities | Collaborators |
 | --- | --- |
 | Manage and track current check-in status |  |
-| Manage and track event signups |  |
+| Manage and track event signups | OrganizerStorageController |
 
 ### AttendeeActivity
 | Responsibilities | Collaborators |
 | --- | --- |
 | Check in to an event by scanning QR code | QRScanner |
 | View event details and announcements |  |
-| Browse event posters/event details of other events |  |
-| Display registered event current and present |  |
+| Browse event posters/event details of other events | OrganizerStorageController |
+| Display registered event current and present | AttendeeStatus |
 | Sign up to attend an event from the event details |  |
 | See what events I have signed up for | AttendeeStorageController |
 
 ### ProfileEditActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Upload a profile picture |  |
+| Upload a profile picture | ProfilePictureGenerator |
 | Remove profile pictures |  |
-| Update information such as name, homepage, and contact information |  |
+| Update information such as name, homepage, and contact information | AttendeeStorageController  |
 
 ### ProfilePictureGenerator
 | Responsibilities | Collaborators |
@@ -125,18 +107,18 @@ Notes:
 ### AttendeeNotificationManager
 | Responsibilities | Collaborators |
 | --- | --- |
-| Receive push notifications with important updates from the event organizers |  |
+| Receive push notifications with important updates from the event organizers | OrganizerNotificationManager |
 
 ### AttendeeStorageController
 | Responsibilities | Collaborators |
 | --- | --- |
-| Store profile details |  |
+| Store profile details | User |
 | Get events signed up for | AttendeeStatus |
 
 ### AttendeeDB
 | Responsibilities | Collaborators |
 | --- | --- |
-| Create profile |  |
+| Create profile | AttendeeStorageController |
 | Update information such as name, homepage, and contact information on  profile |  |
 | Remove profile pictures |  |
 
@@ -151,15 +133,15 @@ Notes:
 | Responsibilities | Collaborators |
 | --- | --- |
 | Browse events| AdministratorDB |
-| Browse profiles | AdministratorDB |
-| Browse images | AdministratorDB |
+| Browse profiles | |
+| Browse images |  |
 
 ### AdministratorEditActivity
 | Responsibilities | Collaborators |
 | --- | --- |
 | Remove events| AdministratorDB |
-| Remove profiles | AdministratorDB |
-| Remove images | AdministratorDB |
+| Remove profiles |  |
+| Remove images |  |
 
 ### AdministratorDB
 | Responsibilities | Collaborators |
@@ -178,7 +160,7 @@ Notes:
 ### GeolocationEditActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Enable or disable geolocation tracking for event verification|  |
+| Enable or disable geolocation tracking for event verification| GeolocationDB  |
 
 ### GeolocationDB
 | Responsibilities | Collaborators |
