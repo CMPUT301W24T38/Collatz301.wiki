@@ -5,3 +5,7 @@ Welcome to the Collatz301 wiki!
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T38/Collatz301/wiki/Part-2:-User-Interface-Mockups-and-Storyboard-Sequences)
 * [CRC Cards](https://github.com/CMPUT301W24T38/Collatz301/wiki/Part-2:-CRC-Cards)
 * [Work Distribution](https://github.com/CMPUT301W24T38/Collatz301/wiki/Part-2:-Work-Distribution)
+
+
+## **Meeting Notes**
+[2024-02-28](https://github.com/CMPUT301W24T38/Collatz301/wiki/2024%E2%80%9004%E2%80%9028)
