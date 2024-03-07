@@ -6,7 +6,9 @@ Welcome to the Collatz301 wiki!
 * [CRC Cards](https://github.com/CMPUT301W24T38/Collatz301/wiki/Part-2:-CRC-Cards)
 * [Work Distribution](https://github.com/CMPUT301W24T38/Collatz301/wiki/Part-2:-Work-Distribution)
 
+## **Project Part 3 Deliverables**
+
 
 ## **Meeting Notes**
-[2024-02-28](https://github.com/CMPUT301W24T38/Collatz301/wiki/2024%E2%80%9004%E2%80%9028)
-[2024-03-06](https://github.com/CMPUT301W24T38/Collatz301/wiki/2024%E2%80%9003%E2%80%9006)
+* [2024-02-28](https://github.com/CMPUT301W24T38/Collatz301/wiki/2024%E2%80%9004%E2%80%9028)
+* [2024-03-06](https://github.com/CMPUT301W24T38/Collatz301/wiki/2024%E2%80%9003%E2%80%9006)
