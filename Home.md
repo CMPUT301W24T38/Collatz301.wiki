@@ -7,6 +7,7 @@ Welcome to the Collatz301 wiki!
 * [Work Distribution](https://github.com/CMPUT301W24T38/Collatz301/wiki/Part-2:-Work-Distribution)
 
 ## **Project Part 3 Deliverables**
+* [UML Diagram](https://github.com/CMPUT301W24T38/Collatz301/wiki/UML-Diagram)
 
 
 ## **Meeting Notes**
