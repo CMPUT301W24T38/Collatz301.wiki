@@ -10,6 +10,6 @@ Welcome to the Collatz301 wiki!
 * [UML Diagram](https://github.com/CMPUT301W24T38/Collatz301/wiki/UML-Diagram)
 * [Updated User Interface Mockups and Storyboard Sequencesm](https://github.com/CMPUT301W24T38/Collatz301/wiki/Updated-User-Interface-Mockups-and-Storyboard-Sequencesm)
 
-## **Meeting Notes**
+## **Meeting Minutes & Sprint Planning**
 * [2024-02-28](https://github.com/CMPUT301W24T38/Collatz301/wiki/2024%E2%80%9004%E2%80%9028)
 * [2024-03-06](https://github.com/CMPUT301W24T38/Collatz301/wiki/2024%E2%80%9003%E2%80%9006)
