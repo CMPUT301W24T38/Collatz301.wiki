@@ -8,7 +8,7 @@ Welcome to the Collatz301 wiki!
 
 ## **Project Part 3 Deliverables**
 * [UML Diagram](https://github.com/CMPUT301W24T38/Collatz301/wiki/UML-Diagram)
-
+* [Updated User Interface Mockups and Storyboard Sequencesm](https://github.com/CMPUT301W24T38/Collatz301/wiki/Updated-User-Interface-Mockups-and-Storyboard-Sequencesm)
 
 ## **Meeting Notes**
 * [2024-02-28](https://github.com/CMPUT301W24T38/Collatz301/wiki/2024%E2%80%9004%E2%80%9028)
