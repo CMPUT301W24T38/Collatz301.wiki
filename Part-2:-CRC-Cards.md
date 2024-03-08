@@ -10,12 +10,7 @@
 | Keeps event poster |  |
 | Keeps limit on event signups |  |
 
-### Organizer
-| Responsibilities | Collaborators |
-| --- | --- |
-| Keeps organizer name |  |
-
-### OrganizerActivity
+### OrganizerFragment
 | Responsibilities | Collaborators |
 | --- | --- |
 | Display a list of attendees who have checked in | OrganizerStorageController |
@@ -24,7 +19,7 @@
 | Display where users are checking in from | Geolocation |
 | Display how many times an attendee has checked into an event |  |
 
-### OrganizerEventEditActivity
+### OrganizerEventFragment
 | Responsibilities | Collaborators |
 | --- | --- |
 | Create a new event | OrganizerStorageController |
@@ -35,7 +30,7 @@
 | --- | --- |
 | Holds a unique QR code |  |
 
-### OrganizerQREditActivity
+### OrganizerQREditFragment
 | Responsibilities | Collaborators |
 | --- | --- |
 | Generate a unique QR code for an event | Event |
@@ -76,6 +71,7 @@
 | Keep homepage |  |
 | Keep contact information |  |
 | Keep profile picture |  |
+| Keeps track if user has organized an event |  |
 
 ### AttendeeStatus
 | Responsibilities | Collaborators |
@@ -83,7 +79,7 @@
 | Manage and track current check-in status |  |
 | Manage and track event signups | OrganizerStorageController |
 
-### AttendeeActivity
+### SigninFragment
 | Responsibilities | Collaborators |
 | --- | --- |
 | Check in to an event by scanning QR code | QRScanner |
@@ -137,7 +133,7 @@
 | Browse profiles | |
 | Browse images |  |
 
-### AdministratorEditActivity
+### AdministratorFragment
 | Responsibilities | Collaborators |
 | --- | --- |
 | Remove events| AdministratorDB |
@@ -158,7 +154,7 @@
 
 ## Geolocation:
 
-### GeolocationEditActivity
+### GeolocationFragment
 | Responsibilities | Collaborators |
 | --- | --- |
 | Enable or disable geolocation tracking for event verification| GeolocationDB  |
