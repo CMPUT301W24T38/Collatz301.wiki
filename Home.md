@@ -18,4 +18,4 @@ Welcome to the Collatz301 wiki!
 * [2024-03-27](https://github.com/CMPUT301W24T38/Collatz301/wiki/2024%E2%80%9003%E2%80%9027)
 
 ## **Other**
-* [Tests](https://github.com/CMPUT301W24T38/Collatz301/wiki/2024%E2%80%9004%E2%80%9028)
+* [Tests](https://github.com/CMPUT301W24T38/Collatz301/wiki/Test-List)
