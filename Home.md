@@ -12,7 +12,7 @@ Welcome to the Collatz301 wiki!
 * [Part 3 Notes](https://github.com/CMPUT301W24T38/Collatz301/wiki/Part-three-notes)
 
 ## **Project Part 4 Deliverables**
-
+* [Notes For TA](https://github.com/CMPUT301W24T38/Collatz301/wiki/Notes-For-TA)
 * [Updated User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T38/Collatz301/wiki/Part-4-Updated-User-Interface-Mockups-and-Storyboard-Sequences)
 * [Updated UML](https://github.com/CMPUT301W24T38/Collatz301/wiki/Updated-UML)
 
