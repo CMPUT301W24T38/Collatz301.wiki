@@ -1,1 +1,2 @@
 * TestCases are written correctly but notification boxes were added and testcases may fail as they are not able to close dialog box
+* APR8 branch is most accurate for showing work distribution, we had issues pushing to main branch so a lot of our commit history is missiog
