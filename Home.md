@@ -11,6 +11,10 @@ Welcome to the Collatz301 wiki!
 * [Updated User Interface Mockups and Storyboard Sequencesm](https://github.com/CMPUT301W24T38/Collatz301/wiki/Updated-User-Interface-Mockups-and-Storyboard-Sequences)
 * [Part 3 Notes](https://github.com/CMPUT301W24T38/Collatz301/wiki/Part-three-notes)
 
+## **Project Part 4 Deliverables**
+
+* [Updated User Interface Mockups and Storyboard Sequencesm]
+
 ## **Meeting Minutes & Sprint Planning**
 * [2024-02-28](https://github.com/CMPUT301W24T38/Collatz301/wiki/2024%E2%80%9004%E2%80%9028)
 * [2024-03-06](https://github.com/CMPUT301W24T38/Collatz301/wiki/2024%E2%80%9003%E2%80%9006)
